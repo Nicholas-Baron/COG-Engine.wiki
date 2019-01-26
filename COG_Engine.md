@@ -6,12 +6,11 @@ Initialize this as your first object in your main function.
 ***
 **Warning**: This class is intended as a singleton. Initializing two `COG_Engine`s will cause warnings and may result in undefined behavior.
 
-
 # API
 ## Constructor(WindowDetails)
 Calling the constructor does the following:
 * Assert that there is only one instance of the engine
-* Initialize the Log
+* Initialize the [Log](https://github.com/Nicholas-Baron/COG-Engine/wiki/Log)
 * Create a platform appropriate window
 * Connect the event system with the currently running window
 ### Parameter

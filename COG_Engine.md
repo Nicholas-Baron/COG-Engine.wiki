@@ -22,7 +22,7 @@ A `WindowDetails` item consists of the following member variables with these def
 The constructor is written in the same order.
 ## `unsigned frame_count() const`
 Returns the amount of frames rendered in the last full second as counted from the start of the application.
-## `static double time()`
-Returns the time in milliseconds since the _last_ constructor call finished.
+## `double time() const`
+Returns the time in milliseconds since the constructor call for this `COG_Engine` finished.
 ## `void run()`
 This function, once called, runs the game until the window is close. 

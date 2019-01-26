@@ -23,6 +23,6 @@ The constructor is written in the same order.
 ## `unsigned frame_count() const`
 Returns the amount of frames rendered in the last full second as counted from the start of the application.
 ## `static double time()`
-Returns the time according to GLFW.
+Returns the time in milliseconds since the _last_ constructor call finished.
 ## `void run()`
 This function, once called, runs the game until the window is close. 

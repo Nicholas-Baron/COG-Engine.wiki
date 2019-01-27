@@ -1,5 +1,5 @@
 # The Files
-[Click this link](https://www.dropbox.com/s/qg62qzp9gtcib11/COG%20Engine%20QuickStart%20Project%20Version%201.zip?dl=0) and extract the zip file into an empty folder (henceforth referred to as "the zip").
+[Click this link](https://www.dropbox.com/s/qg62qzp9gtcib11/COG%20Engine%20QuickStart%20Project%20Version%201.zip?dl=0 "Quickstart zip file") and extract the zip file into an empty folder (henceforth referred to as "the zip").
 # The Easy Way
 Open the sln file with Visual Studios and run to be sure that the project is set up correctly.
 # The Hard Way
@@ -9,3 +9,12 @@ The following Visual Studio project options need to be set:
 * Under "C/C++" -> "Language", the "C++ Language Standard" must be set to at least `C++17`.
 * Under "Linker" -> "General" -> "Additional Library Directories", the `Engine` folder from the zip must be included.
 * Under "Linker" -> "Input", the `COG.lib` must be used as an "Additional Dependency".
+## The Basic `main.cpp`
+```c++
+#include <COG.h>								
+
+int main(){
+    COG::COG_Engine cog;
+    cog.run();
+}
+```

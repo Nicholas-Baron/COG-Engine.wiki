@@ -9,6 +9,7 @@ The following Visual Studio project options need to be set:
 * Under "C/C++" -> "Language", the "C++ Language Standard" must be set to at least `C++17`.
 * Under "Linker" -> "General" -> "Additional Library Directories", the `Engine` folder from the zip must be included.
 * Under "Linker" -> "Input", the `COG.lib` must be used as an "Additional Dependency".
+* The `COG.dll` needs to be both in the output directory and in the `Engine` directory.
 ## The Basic `main.cpp`
 ```c++
 #include <COG.h>								

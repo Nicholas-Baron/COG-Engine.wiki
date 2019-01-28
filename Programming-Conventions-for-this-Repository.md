@@ -11,5 +11,13 @@ The following order is to be used for function declarations, written as a regex
 ## Explanation:
 `COG_API`: this macro is found in `Core.h` and allows an end-user to access the function from the dll
 `inline`: this keyword should be used for functions that are one of the following:
-* the function is defined in a .h
+* the function is defined in a header
+* it is a function declared are defined its' `.cpp`
 * it takes 5 or fewer lines of code to write
+
+## Include order
+Headers should have as few `#include` as possible.
+A `source.cpp` files should have the following order:
+* `#include "precomp/precomp.h"`
+* `#include "source.h"`
+* Other `#include ""`s 

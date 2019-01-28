@@ -8,7 +8,7 @@ The following order is to be used for function declarations, written as a regex
 ```regex
 (COG_API)? (inline)? (constexpr|static|virtual)? return_type(&)? name([a-zA-Z_:\*&]*) (const)? (noexcept)?
 ```
-## Explanation:
+## Explanation
 `COG_API`: this macro is found in `Core.h` and allows an end-user to access the function from the dll
 
 `inline`: this keyword should be used for functions that are one of the following:

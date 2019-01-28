@@ -6,7 +6,7 @@ The following standards are useful for end-users:
 # For Developers
 The following order is to be used for function declarations, written as a regex
 ```regex
-(COG_API)? (inline)? (constepxr|static|virtual)? return_type(&)? name([a-zA-Z_:\*&]*) (const)? (noexcept)?
+(COG_API)? (inline)? (constexpr|static|virtual)? return_type(&)? name([a-zA-Z_:\*&]*) (const)? (noexcept)?
 ```
 ## Explanation:
 `COG_API`: this macro is found in `Core.h` and allows an end-user to access the function from the dll

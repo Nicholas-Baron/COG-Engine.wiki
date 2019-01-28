@@ -10,6 +10,7 @@ The following order is to be used for function declarations, written as a regex
 ```
 ## Explanation:
 `COG_API`: this macro is found in `Core.h` and allows an end-user to access the function from the dll
+
 `inline`: this keyword should be used for functions that are one of the following:
 * the function is defined in a header
 * it is a function declared are defined its' `.cpp`

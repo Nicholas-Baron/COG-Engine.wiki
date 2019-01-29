@@ -30,4 +30,4 @@ These can be accessed by the methods `inline unsigned width() const` and `inline
 ## KeyEvent
 This event is the base for all Key-related events. Each carries the key code of the keystroke that created them. It can be access with `inline int keycode() const`. 
 ### KeyPressedEvent
-This event not only has the keycode of KeyEvent, but also has the number of times the key press was repeated.
+This event not only has the keycode of KeyEvent, but also has the number of times the key press was repeated, accessible through `inline unsigned repeat_count() const`.

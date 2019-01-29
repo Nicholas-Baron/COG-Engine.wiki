@@ -1,0 +1,23 @@
+# Description
+The base class used for all Events that the Engine generates.
+# Usage 
+This class is extended, with each child class containing the data that is needed for the particular event.
+# API
+## `bool handled`
+This `bool` is used by the engine to determine if the event should be sent to the next layer. Set to `true` if the event is no longer needed.
+## `virtual inline EventType type() const`
+Returns the type of event that this event is as an `EventType` enum
+
+**Note**: Most event classes use a `static_type()` method to return their type.
+## `virtual const char* name() const`
+Returns the name as a `const char*`
+## `virtual int category_flags() const`
+Returns the `EventCatagory` enum associated with this event
+## `virtual inline std::string str() const`
+Returns the printable form of the event. This function provides more data about the particular instance. 
+
+**Note**: this function is called for `std::to_string` and `operator<<(std::ostream&, const Event&)`
+## `inline operator std::string() const`
+This is for `static_cast<std::string>` and returns the same value as `str()`.
+## `inline bool in_category(EventCategory category) const`
+Checks whether the event is of the category provided.

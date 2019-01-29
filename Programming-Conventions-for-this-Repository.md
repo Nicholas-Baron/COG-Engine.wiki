@@ -8,6 +8,10 @@ The following order is to be used for function declarations, written as a regex
 ```regex
 (COG_API)? (inline)? (constexpr|static|virtual)? (const)? return_type(&)? [a-z_]{3,}\([a-zA-Z_:\*&]*\) (const)? (override)? (final)? (noexcept)?
 ```
+Classes are declared as follows
+```regex
+class (COG_API)? [A-Z][a-zA-Z0-9]+
+```
 ## Explanation
 `COG_API`: this macro is found in `Core.h` and allows an end-user to access the function from the dll
 

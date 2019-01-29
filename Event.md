@@ -23,6 +23,9 @@ This is for `static_cast<std::string>` and returns the same value as `str()`.
 Checks whether the event is of the category provided.
 
 # Specializations
+The following Event types have additional features not found in other events.
 ## WindowResizeEvent
 This event takes two parameters in its constructor: an `unsigned width` and an `unsigned height`.
 These can be accessed by the methods `inline unsigned width() const` and `inline unsigned height() const`, respectively.
+## KeyEvent
+This event is the base for all Key-related events. Each carries the key code of the keystroke that created them. It can be access with `inline int keycode() const`. 

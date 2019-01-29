@@ -32,4 +32,4 @@ This event is the base for all Key-related events. Each carries the key code of 
 ### KeyPressedEvent
 This event not only has the keycode of KeyEvent, but also has the number of times the key press was repeated, accessible through `inline unsigned repeat_count() const`.
 ## MouseMovedEvent
-This event stores the end position of the mouse
+This event stores the end position of the mouse from the _top left corner_ of the window in pixels. The vector can be accessed through `inline const Vec2d& position() const`, while the individual values can be accessed through `inline double x_val() const` and `inline double y_val() const`.

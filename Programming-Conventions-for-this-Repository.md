@@ -17,7 +17,7 @@ The following order is to be used for function declarations, written as a regex
 * it takes 5 or fewer lines of code to write
 
 ## Include order
-Headers should have as few `#include` as possible.
+Headers should use as few `#include` directives as possible.
 A `source.cpp` files should have the following order:
 * `#include "precomp/precomp.h"`
 * `#include "source.h"`

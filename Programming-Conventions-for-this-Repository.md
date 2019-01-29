@@ -18,7 +18,8 @@ The following order is to be used for function declarations, written as a regex
 
 ## Include order
 Headers should use as few `#include` directives as possible.
-A `source.cpp` files should have the following order:
+
+A `source.cpp` file should have the following order:
 * `#include "precomp/precomp.h"`
 * `#include "source.h"`
 * Other `#include ""`s 

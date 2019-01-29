@@ -13,7 +13,7 @@ The following order is to be used for function declarations, written as a regex
 
 `inline`: this keyword should be used for functions that are one of the following:
 * the function is defined in a header
-* it is a function declared are defined its' `.cpp`
+* it is a function declared and defined in a `.cpp`
 * it takes 5 or fewer lines of code to write
 
 ## Include order

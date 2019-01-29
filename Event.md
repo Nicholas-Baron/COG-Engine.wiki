@@ -23,7 +23,8 @@ This is for `static_cast<std::string>` and returns the same value as `str()`.
 Checks whether the event is of the category provided.
 
 # Specializations
-Specializiations aka "downcasting" can be performed through the function template `inline T& event_cast(Event& e)` where T is a derived class of Event.
+Specializations aka "downcasting" can be performed through the function template `inline T& event_cast(Event& e)` where T is a derived class of Event.
+
 The following Event types have additional features not found in other events.
 ## WindowResizeEvent
 This event takes two parameters in its constructor: an `unsigned width` and an `unsigned height`.

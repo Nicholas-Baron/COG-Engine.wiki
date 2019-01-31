@@ -12,3 +12,10 @@ int main() {
     cog.run();
 }
 ```
+# API
+The following functions are in the `COG` namespace, but are not associated with any class.
+## std::string version_print()
+Returns the version string in the following format: 
+```
+major_version '. 'minor_version '.' revision '_' release_code " codenamed " release_name
+```

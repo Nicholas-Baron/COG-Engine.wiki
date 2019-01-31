@@ -12,4 +12,5 @@ Removes the specified layer and moves the insertion point one back.
 ## `void remove_overlay(std::shared_ptr<Layer> overlay)`
 Removes the specified overlay.
 ## `begin()`, `end()`
+Return the beginning and end iterators, respectively.
 

@@ -6,7 +6,7 @@ The following standards are useful for end-users:
 # For Developers
 The following order is to be used for function declarations, written as a regex
 ```regex
-(COG_API)? (inline)? (constexpr|static|virtual)? (const)? return_type(&)? [a-z_]{3,}\([a-zA-Z_:\*&]*\) (const)? (override)? (final)? (noexcept)?
+(COG_API)? (constexpr)? (inline)? (static|virtual)? (const)? return_type(&)? [a-z_]{3,}\([a-zA-Z_:\*&]*\) (const)? (override)? (final)? (noexcept)?
 ```
 Classes are declared as follows
 ```regex

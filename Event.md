@@ -30,7 +30,7 @@ The following Event types have additional features not found in other events.
 This event takes two parameters in its constructor: an `unsigned width` and an `unsigned height`.
 These can be accessed by the methods `inline unsigned width() const` and `inline unsigned height() const`, respectively.
 ## KeyEvent
-This event is the base for all Key-related events. Each carries the key code of the keystroke that created them. It can be access with `inline int keycode() const`. 
+This event is the base for all Key-related events. Each carries the ASCII/UTF-8 key code of the keystroke that created them. It can be access with `inline int keycode() const`. 
 ### KeyPressedEvent
 This event not only has the keycode of KeyEvent, but also has the number of times the key press was repeated, accessible through `inline unsigned repeat_count() const`.
 ## MouseMovedEvent

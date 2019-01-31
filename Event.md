@@ -36,6 +36,6 @@ This event not only has the keycode of KeyEvent, but also has the number of time
 ## MouseMovedEvent
 This event stores the end position of the mouse from the _top left corner_ of the window in pixels. The vector can be accessed through `const Vec2d& position() const`, while the individual values can be accessed through `double x_val() const` and `double y_val() const`.
 ## MouseScrolledEvent
-This event stores both the x and y offsets for the scroll wheel similar to MouseMosedEvent, replacing both "position" and "val" with "offset".
+This event stores both the x and y offsets for the scroll wheel similar to MouseMovedEvent, replacing both "position" and "val" with "offset".
 ## MouseButtonEvents
-Both MouseButtonPressedEvent and MouseButtonReleasedEvent have the button that was eitier pressed or released accessible through `int mouse_button() const`.
+Both MouseButtonPressedEvent and MouseButtonReleasedEvent have the button that was either pressed or released accessible through `int mouse_button() const`.

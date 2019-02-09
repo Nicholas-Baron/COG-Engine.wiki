@@ -14,3 +14,4 @@ The following are suggestions relating to GameObjects
 * Store in a layer as a `std::shared_ptr`
 * Initialize on attachment
 * Destruct on detachment
+For an example, see [Main_Test.cpp](https://github.com/Nicholas-Baron/COG-Engine/blob/master/Tester/src/Main_Test.cpp)

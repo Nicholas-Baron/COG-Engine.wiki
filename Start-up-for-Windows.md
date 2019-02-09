@@ -1,5 +1,5 @@
 # The Files
-[Click this link](https://www.dropbox.com/s/qg62qzp9gtcib11/COG%20Engine%20QuickStart%20Project%20Version%201.zip?dl=0 "Quickstart zip file") and extract the zip file into an empty folder (henceforth referred to as "the zip").
+[Click this link](https://www.dropbox.com/s/46xpsp23u7e717u/COG%20Engine%20QuickStart%20Project%20Version%202.zip?dl=0 "Quickstart zip file") and extract the zip file into an empty folder (henceforth referred to as "the zip").
 # The Easy Way
 Open the sln file with Visual Studios and run to be sure that the project is set up correctly.
 
